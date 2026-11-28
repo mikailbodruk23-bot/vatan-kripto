@@ -1,20 +1,24 @@
 {
-  "updated_at": "2026-11-28T19:26:05.964958+00:00",
+  "updated_at": "2026-11-28T20:26:27.879144+00:00",
   "results": [
     {
       "coin": "BTC-USDT-SWAP",
       "yonler": {
         "1Dutc": "SHORT",
         "4H": "SHORT",
-        "1H": "BEKLE",
-        "15m": "BEKLE"
+        "1H": "SHORT",
+        "15m": "SHORT"
       },
-      "rsi15m": 43.47,
-      "macd15m": -3.481848,
-      "hacim_orani": 1.23,
-      "puan": 65,
+      "rsi15m": 44.75,
+      "macd15m": -13.984979,
+      "hacim_orani": 0.25,
+      "puan": 90,
       "btc_filtre": true,
-      "karar": "BEKLE"
+      "karar": "SHORT ADAY",
+      "giris_referans": 59305.1,
+      "stop": 59488.453571,
+      "hedef": 58975.063571,
+      "risk_odul": 1.8
     },
     {
       "coin": "ETH-USDT-SWAP",
@@ -22,18 +26,14 @@
         "1Dutc": "SHORT",
         "4H": "SHORT",
         "1H": "SHORT",
-        "15m": "SHORT"
+        "15m": "BEKLE"
       },
-      "rsi15m": 44.46,
-      "macd15m": -0.120782,
-      "hacim_orani": 0.63,
-      "puan": 90,
+      "rsi15m": 47.66,
+      "macd15m": -0.076789,
+      "hacim_orani": 0.4,
+      "puan": 75,
       "btc_filtre": true,
-      "karar": "SHORT ADAY",
-      "giris_referans": 1644.81,
-      "stop": 1651.781786,
-      "hedef": 1632.260786,
-      "risk_odul": 1.8
+      "karar": "BEKLE"
     },
     {
       "coin": "SOL-USDT-SWAP",
@@ -41,12 +41,12 @@
         "1Dutc": "SHORT",
         "4H": "BEKLE",
         "1H": "SHORT",
-        "15m": "SHORT"
+        "15m": "BEKLE"
       },
-      "rsi15m": 43.86,
-      "macd15m": 0.012428,
-      "hacim_orani": 1.06,
-      "puan": 65,
+      "rsi15m": 46.84,
+      "macd15m": 0.022351,
+      "hacim_orani": 0.4,
+      "puan": 45,
       "btc_filtre": true,
       "karar": "BEKLE"
     }
