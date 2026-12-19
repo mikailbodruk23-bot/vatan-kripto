@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:04:59.611378+00:00",
+  "updated_at": "2026-12-19T15:52:11.882651+00:00",
   "results": [
     {
       "coin": "BTC-USDT-SWAP",
@@ -9,9 +9,9 @@
         "1H": "LONG",
         "15m": "LONG"
       },
-      "rsi15m": 59.26,
-      "macd15m": -30.805163,
-      "hacim_orani": 0.54,
+      "rsi15m": 62.18,
+      "macd15m": 5.667338,
+      "hacim_orani": 1.68,
       "puan": 30,
       "btc_filtre": false,
       "karar": "BEKLE"
@@ -21,13 +21,13 @@
       "yonler": {
         "1Dutc": "BEKLE",
         "4H": "LONG",
-        "1H": "LONG",
-        "15m": "LONG"
+        "1H": "BEKLE",
+        "15m": "BEKLE"
       },
-      "rsi15m": 56.27,
-      "macd15m": -1.723936,
-      "hacim_orani": 0.51,
-      "puan": 60,
+      "rsi15m": 51.9,
+      "macd15m": 0.060842,
+      "hacim_orani": 0.6,
+      "puan": 40,
       "btc_filtre": false,
       "karar": "BEKLE"
     },
@@ -39,10 +39,10 @@
         "1H": "LONG",
         "15m": "BEKLE"
       },
-      "rsi15m": 51.49,
-      "macd15m": -0.08939,
-      "hacim_orani": 0.73,
-      "puan": 45,
+      "rsi15m": 55.13,
+      "macd15m": 0.005031,
+      "hacim_orani": 1.24,
+      "puan": 60,
       "btc_filtre": false,
       "karar": "BEKLE"
     }
