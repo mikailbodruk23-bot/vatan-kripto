@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T10:44:24.827993+00:00",
+  "updated_at": "2026-12-22T17:44:24.622139+00:00",
   "results": [
     {
       "coin": "BTC-USDT-SWAP",
       "yonler": {
         "1Dutc": "SHORT",
-        "4H": "SHORT",
-        "1H": "BEKLE",
-        "15m": "LONG"
+        "4H": "BEKLE",
+        "1H": "LONG",
+        "15m": "SHORT"
       },
-      "rsi15m": 58.55,
-      "macd15m": 40.511511,
-      "hacim_orani": 0.5,
-      "puan": 40,
-      "btc_filtre": true,
+      "rsi15m": 38.62,
+      "macd15m": -36.585185,
+      "hacim_orani": 1.48,
+      "puan": 65,
+      "btc_filtre": false,
       "karar": "BEKLE"
     },
     {
@@ -22,13 +22,13 @@
         "1Dutc": "BEKLE",
         "4H": "SHORT",
         "1H": "SHORT",
-        "15m": "BEKLE"
+        "15m": "SHORT"
       },
-      "rsi15m": 53.03,
-      "macd15m": 2.138928,
-      "hacim_orani": 0.58,
-      "puan": 35,
-      "btc_filtre": true,
+      "rsi15m": 38.23,
+      "macd15m": -0.936694,
+      "hacim_orani": 2.16,
+      "puan": 80,
+      "btc_filtre": false,
       "karar": "BEKLE"
     },
     {
@@ -37,13 +37,13 @@
         "1Dutc": "SHORT",
         "4H": "SHORT",
         "1H": "SHORT",
-        "15m": "LONG"
+        "15m": "SHORT"
       },
-      "rsi15m": 54.58,
-      "macd15m": 0.067415,
-      "hacim_orani": 0.28,
-      "puan": 55,
-      "btc_filtre": true,
+      "rsi15m": 39.01,
+      "macd15m": -0.038478,
+      "hacim_orani": 1.32,
+      "puan": 100,
+      "btc_filtre": false,
       "karar": "BEKLE"
     }
   ]
